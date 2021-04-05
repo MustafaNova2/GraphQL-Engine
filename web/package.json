@@ -2,6 +2,7 @@
   "name": "webapp",
   "version": "0.1.0",
   "private": true,
+  "author": "MustafaNova2",
   "dependencies": {
     "axios": "^0.20.0",
     "gql-query-builder": "3.5.0",
